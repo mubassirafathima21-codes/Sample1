@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Interactive Website</title>
+    <title>My Interactive Webpage</title>
 
     <style>
         body {
@@ -39,7 +39,7 @@
 <body>
 
     <div class="container">
-        <h1>Welcome!</h1>
+        <h1>Welcome to the webpage</h1>
 
         <p id="message">Click the button to interact.</p>
 
